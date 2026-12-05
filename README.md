@@ -13,17 +13,17 @@ Save favorite workouts - Microservice 9 (Bookmark)
 
 ## Structure
 workout-tracker-main/
-│
-├── app.py
-├── workouts.json
-├── requirements.txt
-├── README.md
-│
-├── services/
-│ ├── search_filter_service/
-│ ├── recommendation_service/
-│ ├── validation_service/
-│ └── bookmark_service/
+
+- app.py
+- workouts.json
+- requirements.txt
+- README.md
+
+-- services/
+--- search_filter_service/
+--- recommendation_service/
+--- validation_service/
+--- bookmark_service/
 
 Each service runs independently on its own port.
 
